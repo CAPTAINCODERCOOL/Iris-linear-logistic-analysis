@@ -1,0 +1,6 @@
+{
+  "model": "LinReg1: petal width \u2190 petal length",
+  "l2": 0.1,
+  "W_diff_norm": 0.05883774486244109,
+  "b_diff_norm": 0.0031449241469669875
+}
